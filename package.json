@@ -12,7 +12,7 @@
     "typechain": "typechain --target ethers-v5 --outDir ./contracts/types './contracts/*.json'"
   },
   "dependencies": {
-    "next": "^10.0.4",
+    "next": "^14.2.32",
     "react": "^17.0.1",
     "react-dom": "^17.0.1"
   },
